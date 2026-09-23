@@ -6,7 +6,7 @@
   "order_select_limit": 20,
 
   "currency_limits": {
-    "GBP": 6,
+    "GBP": 10,
     "AUD": 50
   },
 
