@@ -1,25 +1,20 @@
 {
-  "version": 54,
+  "version": 55,
   "enabled": true,
   "auto_update_hours": 6,
-
   "order_select_limit": 20,
-
   "currency_limits": {
     "GBP": 10,
     "AUD": 50
   },
-
   "limit_rules": {
     "uk_limit_enabled": true,
     "au_limit_enabled": false
   },
-
   "to_pay_rules": {
     "disable_label_uk": true,
     "disable_label_au": false
   },
-
   "cards": {
     "default": {
       "enabled": true,
@@ -36,140 +31,37 @@
       "allow_pay_above_limit": false
     }
   },
-
   "allowed_cards": [
-    "3512",
-    "7366",
-    "7191",
-    "1788",
-    "5657",
-    "1506",
-    "4058",
-    "5238",
-    "8400",
-    "1389",
-    "0325",
-    "5070",
-     "9131",
-    "3278"
+    "3512", "7366", "7191", "1788", "5657", "1506", "4058",
+    "5238", "8400", "1389", "0325", "5070", "9131", "3278"
   ],
-{
-  "version": 53,
-  "enabled": true,
-  "auto_update_hours": 6,
-
-  "order_select_limit": 20,
-
-  "currency_limits": {
-    "GBP": 10,
-    "AUD": 50
-  },
-
-  "limit_rules": {
-    "uk_limit_enabled": true,
-    "au_limit_enabled": false
-  },
-
-  "to_pay_rules": {
-    "disable_label_uk": true,
-    "disable_label_au": false
-  },
-
-  "cards": {
-    "default": {
-      "enabled": true,
-      "hide_radio_above": 20,
-      "currency": "GBP",
-      "label": "Default Card",
-      "allow_pay_above_limit": false
-    },
-    "AU": {
-      "enabled": false,
-      "hide_radio_above": 15,
-      "currency": "AUD",
-      "label": "Australia Card",
-      "allow_pay_above_limit": false
-    }
-  },
-
-  "allowed_cards": [
-    "3512",
-    "7366",
-    "7191",
-    "1788",
-    "5657",
-    "1506",
-    "4058",
-    "5238",
-    "8400",
-    "1389",
-    "0325",
-    "5070",
-     "9131",
-    "3278"
-  ],
-"card_names": {
-  "9469": "Main Atta",
-  "0913": "Riaz",
+  "card_names": {
+    "9469": "Main Atta",
+    "0913": "Riaz",
     "0678": "kazim",
     "2180": "Asif",
-  "6840": "Gulbaz"
-   "2436": "Zia",
-
-   "5027": "saira",
+    "6840": "Gulbaz",
+    "2436": "Zia",
+    "5027": "saira",
     "6331": "Maria",
-  "4673": "Zeeshan",
-  
-  "3043": "Kashif"
-
-
-
-  
-},
+    "4673": "Zeeshan",
+    "3043": "Kashif"
+  },
   "skip_keywords": [
-  "Hot Game Minecrafts",
+    "Hot Game Minecrafts",
     "WeAct STM32U585CIU6",
     "WeAct USB to",
     "One Piece Anime Jolly Roger",
-     "Twsit Lock Phone Case ",
+    "Twsit Lock Phone Case ",
     "NILLKIN For Oneplus",
     "Large Strong Black"
-  
-  
-],
-
+  ],
   "csv_export_enabled": true,
   "bulk_cancel_enabled": true,
   "show_panel_default": true,
-
   "features": {
     "duplicate_checker": false
   },
-
-  "workers": {
-    "postcode_tracking": 10
-  }
-}
-  "skip_keywords": [
-  "Hot Game Minecrafts",
-    "WeAct STM32U585CIU6",
-    "WeAct USB to",
-    "One Piece Anime Jolly Roger",
-     "Twsit Lock Phone Case ",
-    "NILLKIN For Oneplus",
-    "Large Strong Black"
-  
-  
-],
-
-  "csv_export_enabled": true,
-  "bulk_cancel_enabled": true,
-  "show_panel_default": true,
-
-  "features": {
-    "duplicate_checker": false
-  },
-
   "workers": {
     "postcode_tracking": 10
   }
