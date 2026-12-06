@@ -1,5 +1,5 @@
 {
-  "version": 52,
+  "version": 53,
   "enabled": true,
   "auto_update_hours": 6,
 
@@ -53,7 +53,12 @@
      "9131",
     "3278"
   ],
-
+"card_names": {
+  "9469": "Main Atta",
+  "0913": "Riaz",
+    "0913": "0678",
+  "6840": "Gulbaz"
+},
   "skip_keywords": [
   "Hot Game Minecrafts",
     "WeAct STM32U585CIU6",
