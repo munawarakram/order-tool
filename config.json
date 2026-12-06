@@ -23,7 +23,7 @@
   "cards": {
     "default": {
       "enabled": true,
-      "hide_radio_above": 4,
+      "hide_radio_above": 20,
       "currency": "GBP",
       "label": "Default Card",
       "allow_pay_above_limit": false
@@ -59,10 +59,13 @@
     "0678": "kazim",
     "2180": "Asif",
   "6840": "Gulbaz"
+   "2436": "Zia",
 
-   "5027": "Maria",
-    "6331": "Saira",
-  "6840": "Gulbaz"
+   "5027": "saira",
+    "6331": "Maria",
+  "4673": "Zeeshan",
+  
+  "3043": "Kashif"
 
 
 
